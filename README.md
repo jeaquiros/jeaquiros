@@ -7,7 +7,7 @@
 - 🎓 Finishing my Bachelor's Degree in Software Development
 - 🚀 Currently building personal projects to go deeper into GIS automation applied to the energy and utilities sector
 
-## 📫 How to reach me
+<!--## 📫 How to reach me-->
 
 <!--[![Email](https://img.shields.io/badge/Email-acostajeannine%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:acostajeannine@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)-->
