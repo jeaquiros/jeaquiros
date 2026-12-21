@@ -34,6 +34,6 @@
 ![FME](https://img.shields.io/badge/FME-EE7D30?style=for-the-badge&logo=safe&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-## 📊 GitHub Stats
+<!--## 📊 GitHub Stats
 
-![Jeannine's GitHub stats](https://github-stats-extended.vercel.app/api?username=jeaquiros&show_icons=true&theme=tokyonight&hide_border=true)
+![Jeannine's GitHub stats](https://github-stats-extended.vercel.app/api?username=jeaquiros&show_icons=true&theme=tokyonight&hide_border=true)-->
